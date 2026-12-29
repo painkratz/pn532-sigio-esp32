@@ -1,0 +1,15 @@
+# Private card keys
+main/card_keys.h
+
+# Build output and generated config
+build/
+sdkconfig
+sdkconfig.old
+managed_components/
+dependencies.lock
+
+# Local notes, captures and backups (may contain card data)
+*.log
+backup-*/
+solver/
+ROADMAP.md
